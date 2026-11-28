@@ -955,6 +955,24 @@
    "emb": "36x56g",
    "cat": "Frios e congelados",
    "foto": "3156-hamburguer-friboi.webp"
+  },
+  "3157": {
+   "nome": "Biscoito Cream Cracker Ninfa",
+   "emb": "20x350g",
+   "cat": "Biscoitos",
+   "foto": "3157-cream-cracker-ninfa.webp"
+  },
+  "3158": {
+   "nome": "Palha de Aço Bombril",
+   "emb": "20x45g",
+   "cat": "Limpeza e higiene",
+   "foto": "3158-palha-aco-bombril.webp"
+  },
+  "3159": {
+   "nome": "Biscoito Cream Cracker Trigolino",
+   "emb": "20x345g",
+   "cat": "Biscoitos",
+   "foto": "3159-cream-cracker-trigolino.webp"
   }
  }
 }
