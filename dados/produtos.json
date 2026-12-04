@@ -973,6 +973,18 @@
    "emb": "20x345g",
    "cat": "Biscoitos",
    "foto": "3159-cream-cracker-trigolino.webp"
+  },
+  "3160": {
+   "nome": "Óleo de Soja Soya",
+   "emb": "20x900ml",
+   "cat": "Óleos e açúcar",
+   "foto": "3160-oleo-soya.webp"
+  },
+  "3161": {
+   "nome": "Frango Inteiro com Miúdos Sadia",
+   "emb": "16,5kg",
+   "cat": "Frios e congelados",
+   "foto": "3161-frango-inteiro-sadia.webp"
   }
  }
 }
