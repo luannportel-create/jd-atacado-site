@@ -991,6 +991,30 @@
    "emb": "16x2un",
    "cat": "Papéis",
    "foto": "3162-papel-toalha-petalas.webp"
+  },
+  "3163": {
+   "nome": "Creme de Leite Leve Italac",
+   "emb": "24x200g",
+   "cat": "Leites e derivados",
+   "foto": "3163-creme-leite-italac.webp"
+  },
+  "3164": {
+   "nome": "Frango Inteiro sem Miúdos Sadia",
+   "emb": "16,5kg",
+   "cat": "Frios e congelados",
+   "foto": "3164-frango-inteiro-sem-miudos-sadia.webp"
+  },
+  "3165": {
+   "nome": "Amaciante Brinort Concentrado Wonderful",
+   "emb": "6x2L",
+   "cat": "Limpeza e higiene",
+   "foto": "3165-amaciante-brinort-wonderful.webp"
+  },
+  "3166": {
+   "nome": "Amaciante Brinort Concentrado Enjoy",
+   "emb": "6x2L",
+   "cat": "Limpeza e higiene",
+   "foto": "3166-amaciante-brinort-enjoy.webp"
   }
  }
 }
