@@ -1015,6 +1015,24 @@
    "emb": "6x2L",
    "cat": "Limpeza e higiene",
    "foto": "3166-amaciante-brinort-enjoy.webp"
+  },
+  "3169": {
+   "nome": "Hambúrguer Misto Sadia",
+   "emb": "36x56g",
+   "cat": "Frios e congelados",
+   "foto": "3169-hamburguer-sadia.webp"
+  },
+  "3170": {
+   "nome": "Bisteca Suína Sadia",
+   "emb": "1x10kg",
+   "cat": "Frios e congelados",
+   "foto": "3170-bisteca-sadia.webp"
+  },
+  "3171": {
+   "nome": "Arroz Parboilizado Catarinão",
+   "emb": "30x1kg",
+   "cat": "Arroz, feijão e farinhas",
+   "foto": "3171-arroz-catarinao.webp"
   }
  }
 }
