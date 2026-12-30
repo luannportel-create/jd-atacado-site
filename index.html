@@ -236,7 +236,7 @@ function loadIds(key,oldKey){const ok=(id,n)=>products[id]&&products[id].disp&&p
 function storeIds(key,oldKey,o){try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(Object.entries(o).filter(([id])=>products[id]).map(([id,n])=>[keyOf(products[id]),n]))));localStorage.removeItem(oldKey)}catch(e){}}
 let cart=loadIds('jd_cart_v3','jd_cart_v2');const money=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const OFERTA='Leve mais, pague menos';const temOferta=p=>!p.hidden&&p.disp&&p.tiers&&p.tiers.length;
 // TEMA DE NATAL: mude para false em janeiro para voltar ao site normal (faixa, banner e categoria somem).
-const NATAL=false;const CAT_NATAL='Especial de Natal';
+const NATAL=true;const CAT_NATAL='Especial de Natal';
 const COD_NATAL=new Set(['3048','3049','3109','3050','3051','3052','3103','3122','3106','3107','3079','3078','3114','3152','3021','3022','3023','3024','3038','3039','3040','3080','3157','3159','3142','3143','3144','3137','3136','3154','3005','3006']);
 const temNatal=p=>NATAL&&!p.hidden&&COD_NATAL.has(String(p.cod));
 document.documentElement.classList.toggle('natal',NATAL);
